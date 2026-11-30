@@ -14,7 +14,7 @@ document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',e
 document.querySelectorAll('[data-sales]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();open(b.dataset.sales)}));
 const sectorEnquiry=new URLSearchParams(window.location.search).get('enquiry');
 const presetType=sectorEnquiry==='Developer'?'Developers & Self-Build':sectorEnquiry;
-if(['Residential','Commercial','Developers & Self-Build'].includes(presetType)){open(presetType);const params=new URLSearchParams(window.location.search);const estimate=params.get('solarEstimate');if(presetType==='Residential'&&estimate){data.details=estimate.slice(0,1500);data.services=[params.get('solarBattery')==='yes'?'Solar + Battery':'Solar PV'];}step=1;render();}
+if(['Residential','Commercial','Developers & Self-Build'].includes(presetType)){open(presetType);const params=new URLSearchParams(window.location.search);const estimate=params.get('solarEstimate');if(['Residential','Commercial'].includes(presetType)&&estimate){data.details=estimate.slice(0,1500);data.services=[params.get('solarBattery')==='yes'?'Solar + Battery':'Solar PV'];}step=1;render();}
 
 $('#close').onclick=close;$('#overlay').addEventListener('click',e=>{if(e.target===$('#overlay'))close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#overlay').classList.contains('show'))close()});
 function capture(validate=true){if(step===0)return !!data.type;const form=$('#form-body');if(step===1){const selected=[...form.querySelectorAll('input[name="serviceChoice"]:checked')].map(x=>x.value);if(validate&&!selected.length){alert('Please select at least one service.');return false}data.services=selected;}
