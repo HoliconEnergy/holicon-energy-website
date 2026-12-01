@@ -182,6 +182,16 @@
       "source": "/complaints-policy/",
       "destination": "/policy/",
       "permanent": true
+    },
+    {
+      "source": "/privacy/",
+      "destination": "/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/cookie-policy/",
+      "destination": "/privacy-policy/",
+      "permanent": true
     }
   ]
 }
