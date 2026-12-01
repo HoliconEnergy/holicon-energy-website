@@ -91,5 +91,17 @@
       "source": "/aftercare/ecoflow.html",
       "destination": "/ecoflow.html"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/blog/",
+      "destination": "/knowledge/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/",
+      "destination": "/knowledge/",
+      "permanent": true
+    }
   ]
 }
