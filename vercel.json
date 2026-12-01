@@ -177,6 +177,11 @@
       "source": "/tesla-powerwall/",
       "destination": "/battery-storage/",
       "permanent": true
+    },
+    {
+      "source": "/complaints-policy/",
+      "destination": "/policy/",
+      "permanent": true
     }
   ]
 }
