@@ -102,6 +102,81 @@
       "source": "/faq/",
       "destination": "/knowledge/",
       "permanent": true
+    },
+    {
+      "source": "/solar-pv-panels-spalding/",
+      "destination": "/areas/spalding/",
+      "permanent": true
+    },
+    {
+      "source": "/battery-storage-spalding/",
+      "destination": "/areas/spalding/",
+      "permanent": true
+    },
+    {
+      "source": "/solar-pv-panels-lincolnshire/",
+      "destination": "/solar-pv-panels/",
+      "permanent": true
+    },
+    {
+      "source": "/solar-pv-panels-norfolk/",
+      "destination": "/areas/",
+      "permanent": true
+    },
+    {
+      "source": "/solar-pv-panels-cambridge/",
+      "destination": "/areas/",
+      "permanent": true
+    },
+    {
+      "source": "/battery-storage-norfolk/",
+      "destination": "/battery-storage/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-gallery/",
+      "destination": "/our-work/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/ja-solar-panels/",
+      "destination": "/our-work/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/solax-power/",
+      "destination": "/our-work/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/solar-tiles/",
+      "destination": "/our-work/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/givenergy-battery/",
+      "destination": "/our-work/",
+      "permanent": true
+    },
+    {
+      "source": "/solar-pv-panels-5-2-2/",
+      "destination": "/solar-pv-panels/",
+      "permanent": true
+    },
+    {
+      "source": "/solar-pv-panels-5/",
+      "destination": "/solar-pv-panels/",
+      "permanent": true
+    },
+    {
+      "source": "/solar-pv-panels-5-2/",
+      "destination": "/battery-storage/",
+      "permanent": true
+    },
+    {
+      "source": "/tesla-powerwall/",
+      "destination": "/battery-storage/",
+      "permanent": true
     }
   ]
 }
