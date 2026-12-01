@@ -1,0 +1,7 @@
+# Holicon Analytics launch setup
+
+1. Create or reuse a GA4 web data stream for https://holiconenergy.co.uk/. Set its Measurement ID in assets/analytics-config.js only after verifying the property belongs to Holicon.
+2. Disable Enhanced Measurement in the web data stream (including automatic form interactions and outbound links), and disable Google signals, advertising personalisation and advertising integrations. Use the manually implemented events only. Review GA4 data redaction and retention settings before enabling.
+3. Mark generate_lead as a key event. Event category is one of residential, commercial, developer, unknown. contact_handoff is a click/open, not a delivered enquiry. support_request and calculator_use are separate. Custom dimension category can be registered in GA4 if required.
+4. Test in a fresh browser: no Google tag request before choice; reject has no Google requests; accept loads tag and a page_view; real successful form submissions trigger generate_lead; inspect requests for personal data; withdraw, check cookie removal and reload; test telephone, WhatsApp and calculator events. Verify preview and production separately. Check actual hosting/security cookies.
+5. Add/verify the domain property in Google Search Console via DNS TXT record (preserve email records). Submit https://holiconenergy.co.uk/sitemap.xml after launch. Search Console is not a client-side tracking tag.
