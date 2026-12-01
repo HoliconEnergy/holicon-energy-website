@@ -2,3 +2,5 @@
 .he-accreditation-card.has-logo{min-height:112px}.he-accreditation-card.has-logo img{max-height:80px;max-width:100%;width:auto;height:auto;object-fit:contain}.he-accreditation-card[data-accreditation=hies].has-logo{flex-grow:1.7}.he-accreditation-card.has-logo.he-trustmark-dark{background:#1b2423}.he-accreditation-card.has-logo.he-trustmark-dark img{max-width:100%;max-height:66px}
 
 .he-accreditation-card img[hidden]{display:none!important}.he-accreditation-card img:not([hidden]){display:block;max-width:100%;height:auto;max-height:80px;object-fit:contain}.he-accreditation-card.has-logo{min-height:112px}
+
+.he-accreditation-card[data-accreditation=trustmark].has-logo,.he-accreditation-card[data-accreditation=napit].has-logo{background:#fff}.he-accreditation-card[data-accreditation=trustmark] img,.he-accreditation-card[data-accreditation=napit] img{width:100%;max-width:220px;max-height:95px;object-fit:contain}
