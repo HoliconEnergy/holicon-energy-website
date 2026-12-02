@@ -2,4 +2,4 @@
 window.HOLICON_GA4_ID = '';
 
 // Shared site bootstrapping: independent of analytics consent. All assets are first-party.
-(() => { const style=document.createElement('link');style.rel='stylesheet';style.href='/assets/site-extras.css';document.head.append(style);const config=document.createElement('script');config.src='/assets/site-settings.js';config.onload=()=>{const script=document.createElement('script');script.src='/assets/site-extras.js';document.head.append(script);};document.head.append(config);})();
+(() => { const style=document.createElement('link');style.rel='stylesheet';style.href='/assets/site-extras.css?v=2';document.head.append(style);const config=document.createElement('script');config.src='/assets/site-settings.js';config.onload=()=>{const script=document.createElement('script');script.src='/assets/site-extras.js?v=2';document.head.append(script);};document.head.append(config);})();
