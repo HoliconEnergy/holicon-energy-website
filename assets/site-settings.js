@@ -16,6 +16,6 @@ window.HOLICON_SITE_SETTINGS = {
     closureMessage: 'Our office is closed for the festive period. We will respond after we reopen on 5th January.'
   }],
   // Seasonal driver overlays can be exchanged independently of the original van artwork.
-  seasonalDrivers: [{id:'christmas-2026',start:'2026-12-01T00:00:00+00:00',end:'2027-01-01T00:00:00+00:00',overlay:'/assets/seasonal-driver-santa.svg'}],
+  seasonalDrivers: [{id:'christmas-2026',start:'2026-12-01T00:00:00+00:00',end:'2027-01-01T00:00:00+00:00',overlay:'/assets/seasonal-driver-santa-photo.svg'}],
   snow: {start: '2026-12-01T00:00:00+00:00', end: '2027-01-01T00:00:00+00:00'}
 };
