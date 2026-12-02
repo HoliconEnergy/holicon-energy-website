@@ -1,0 +1,3 @@
+# Website announcements and seasonal features
+
+Edit assets/site-settings.js to publish notices. Use unique IDs; set publish and expires ISO timestamps with the correct UK offset. Expiry is exclusive. Supported types: general, availability, information, urgent. Optional closureStarts, closureEnds and closureMessage also update the WhatsApp menu. Past notices remain visible in the Knowledge Hub. To remove snow, set the end date in the past. Snow appears only on the homepage and respects reduced motion. The contact number matches the existing homepage enquiry flow. No WhatsApp API, live chatbot, or analytics activation is introduced. WhatsApp clicks use existing consent-aware analytics handling if a GA4 ID is configured.
