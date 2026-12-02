@@ -59,17 +59,17 @@ function snow(){
  for(let i=0;i<25;i++){const f=el('i','he-snowflake');const r=Math.random();f.style.setProperty('--x',(Math.random()*100).toFixed(2)+'%');f.style.setProperty('--size',(2+r*3).toFixed(1)+'px');f.style.setProperty('--duration',(12+Math.random()*13).toFixed(1)+'s');f.style.setProperty('--delay',(-Math.random()*25).toFixed(1)+'s');f.style.setProperty('--drift',(-40+Math.random()*80).toFixed(0)+'px');flakes.append(f);}
  document.body.append(flakes);
 }
-function festiveHat(){
- const header=document.querySelector('header');
- if(!header)return;
- const brand=header.querySelector('.brand-logo, .brand, .logo')||Array.from(header.querySelectorAll('a[href="/"],a[href="/#home"]')).find(a=>/holicon/i.test(a.textContent)||/holicon/i.test(a.querySelector('img')?.alt||''));
- if(!brand)return;
- const on=inRange(s.snow.start,s.snow.end);
- brand.classList.toggle('he-festive-logo',on);
+function seasonalDriver(){
+ const hero=document.querySelector('.render-hero');
+ if(!hero)return;
+ const scene=(s.seasonalDrivers||[]).find(item=>inRange(item.start,item.end)&&/^\/assets\/[a-z0-9-]+\.svg$/i.test(item.overlay));
+ hero.classList.toggle('he-seasonal-hero',!!scene);
+ if(scene)hero.style.setProperty('--he-seasonal-overlay','url("'+scene.overlay+'")');
+ else hero.style.removeProperty('--he-seasonal-overlay');
 }
 function init(){for(const n of s.bulletins){try{if(sessionStorage.getItem('he-dismissed-'+n.id))dismissed.add(n.id);}catch(_){}}
- renderBanner();renderArchive();contact();snow();festiveHat();
- let prior=active().map(n=>n.id).join('|');function refresh(){const next=active().map(n=>n.id).join('|');if(next!==prior){prior=next;renderBanner();renderArchive();}if(dialog)dialog.querySelector('.he-wa-office').textContent=office();snow();festiveHat();}
+ renderBanner();renderArchive();contact();snow();seasonalDriver();
+ let prior=active().map(n=>n.id).join('|');function refresh(){const next=active().map(n=>n.id).join('|');if(next!==prior){prior=next;renderBanner();renderArchive();}if(dialog)dialog.querySelector('.he-wa-office').textContent=office();snow();seasonalDriver();}
  setInterval(refresh,60000);document.addEventListener('visibilitychange',refresh);matchMedia('(prefers-reduced-motion: reduce)').addEventListener?.('change',snow);
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
