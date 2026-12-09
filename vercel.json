@@ -192,6 +192,16 @@
       "source": "/cookie-policy/",
       "destination": "/privacy-policy/",
       "permanent": true
+    },
+    {
+      "source": "/solax/",
+      "destination": "/aftercare/solax.html",
+      "permanent": true
+    },
+    {
+      "source": "/category/holicon/",
+      "destination": "/knowledge/",
+      "permanent": true
     }
   ]
 }
